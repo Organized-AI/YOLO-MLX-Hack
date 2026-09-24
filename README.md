@@ -21,3 +21,7 @@ normal GitHub access instead of one-off downloads.
 
 The public repo is only the project entry point. The working source lives in the
 private gated repo.
+
+---
+
+Maintained by Jordaaan Hill ([LinkedIn](https://www.linkedin.com/in/jordaaanhill)).
